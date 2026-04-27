@@ -1,0 +1,20 @@
+package demo.dao;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Repository;
+
+import demo.Entity.Student;
+import demo.Repository.StudentRepository;
+@Repository
+public class StudentDaoImpl implements StudentRepository {
+@Autowired
+private StudentRepository repository;
+
+public Student save(Student st) {
+	Student save= repository.save(st);
+	return save;
+}
+
+
+
+}
